@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #0A0E0C; -webkit-font-smoothing: antialiased; }
+  a { color: #C8A44D; text-decoration: none; }
+  a:hover { color: #E0C079; }
+</style>
+</helmet>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="markB" viewBox="20 2 160 178">
+    <circle cx="100" cy="100" r="76" fill="#14342B"></circle>
+    <rect x="46" y="110" width="18" height="40" rx="9" fill="#5AA286"></rect>
+    <rect x="82" y="88" width="18" height="62" rx="9" fill="#5AA286"></rect>
+    <rect x="118" y="6" width="18" height="144" rx="9" fill="#C8A44D"></rect>
+    <circle cx="100" cy="100" r="76" fill="none" stroke="#C8A44D" stroke-width="8" stroke-linecap="round" stroke-dasharray="443 34.5" stroke-dashoffset="74.3"></circle>
+  </symbol>
+  <symbol id="markBMono" viewBox="20 2 160 178">
+    <path d="M100 20 A80 80 0 1 1 99.9 20 Z M46 110 h18 v40 h-18 Z M82 88 h18 v62 h-18 Z M118 30 h18 v120 h-18 Z" fill="currentColor" fill-rule="evenodd"></path>
+  </symbol>
+  <symbol id="stepBars" viewBox="0 0 120 60">
+    <rect x="0" y="40" width="14" height="20" fill="#5AA286"></rect>
+    <rect x="26" y="28" width="14" height="32" fill="#5AA286"></rect>
+    <rect x="52" y="16" width="14" height="44" fill="#5AA286"></rect>
+    <rect x="78" y="4" width="14" height="56" fill="#C8A44D"></rect>
+  </symbol>
+  <symbol id="arcDevice" viewBox="0 0 200 200">
+    <circle cx="100" cy="100" r="88" fill="none" stroke="#C8A44D" stroke-width="3" stroke-linecap="round" stroke-dasharray="470 83" stroke-dashoffset="80"></circle>
+  </symbol>
+</svg>
+
+<section style="font-family:Archivo, Helvetica, sans-serif; color:#E7EBE8; background:#0A0E0C; display:flex; flex-direction:column; align-items:center; gap:40px; padding:48px 32px 96px; box-sizing:border-box">
+
+  <div style="width:1180px; max-width:100%; display:flex; flex-direction:column; gap:40px">
+
+    <div style="position:relative; display:flex; flex-direction:column; gap:36px; padding:72px 64px; background:#14342B; border:1px solid rgba(200,164,77,0.3); overflow:hidden">
+      <div style="position:absolute; right:-90px; top:-70px; width:420px; height:420px; opacity:0.16">
+        <svg width="420" height="420" style="display:block"><use href="#arcDevice"></use></svg>
+      </div>
+      <div style="display:flex; align-items:center; gap:22px">
+        <svg width="84" height="84" style="display:block"><use href="#markB"></use></svg>
+        <div style="width:1px; height:56px; background:rgba(200,164,77,0.35)"></div>
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 130, 'wght' 800; font-size:62px; letter-spacing:0.01em; line-height:1; color:#C8A44D">1PB</div>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:14px">
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 125, 'wght' 700; font-size:44px; line-height:1.05; letter-spacing:-0.005em; color:#F2F2EE">Brand Identity Guide</div>
+        <div style="font-size:14px; font-weight:600; letter-spacing:0.34em; text-transform:uppercase; color:#C8A44D">Built to be better.</div>
+      </div>
+      <div style="max-width:640px; font-size:16px; line-height:1.6; color:rgba(242,242,238,0.82); text-wrap:pretty">1PB means 1% Better. A youth community that uses sport as the entry point to bring young people together, build relationships, encourage personal growth and create opportunities through business, careers, entrepreneurship and community. Starting in Croydon with badminton in winter, tennis in spring and summer, football and further sports to follow.</div>
+      <div style="display:flex; gap:36px; padding-top:14px; border-top:1px solid rgba(200,164,77,0.22)">
+        <div style="display:flex; flex-direction:column; gap:6px">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; color:rgba(242,242,238,0.5)">Core audience</div>
+          <div style="font-size:15px; font-weight:700">14–18</div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:6px">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; color:rgba(242,242,238,0.5)">Wider community</div>
+          <div style="font-size:15px; font-weight:700">14–25</div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:6px">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; color:rgba(242,242,238,0.5)">Social</div>
+          <div style="font-size:15px; font-weight:700">@1pbclub</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <div style="display:flex; align-items:baseline; gap:14px; border-bottom:1px solid rgba(200,164,77,0.2); padding-bottom:12px">
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:13px; color:#C8A44D">01</div>
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 700; font-size:24px; letter-spacing:0.01em">Colour palette</div>
+        <div style="font-size:12px; color:#7C857F; margin-left:auto">Hunter Green dominant · Gold strategic</div>
+      </div>
+      <div style="display:flex; gap:16px; flex-wrap:wrap">
+        <div style="flex:2 1 340px; display:flex; flex-direction:column; justify-content:flex-end; gap:8px; height:200px; padding:22px; background:#14342B; border:1px solid rgba(200,164,77,0.2); box-sizing:border-box">
+          <div style="font-size:15px; font-weight:700">Hunter Green</div>
+          <div style="font-size:12px; letter-spacing:0.1em; color:rgba(242,242,238,0.7)">#14342B · Primary, 60% of any layout</div>
+        </div>
+        <div style="flex:1 1 200px; display:flex; flex-direction:column; justify-content:flex-end; gap:8px; height:200px; padding:22px; background:#0A0E0C; border:1px solid rgba(255,255,255,0.1); box-sizing:border-box">
+          <div style="font-size:15px; font-weight:700">Carbon</div>
+          <div style="font-size:12px; letter-spacing:0.1em; color:#7C857F">#0A0E0C · Backgrounds</div>
+        </div>
+        <div style="flex:1 1 200px; display:flex; flex-direction:column; justify-content:flex-end; gap:8px; height:200px; padding:22px; background:#C8A44D; border:1px solid rgba(0,0,0,0.15); box-sizing:border-box">
+          <div style="font-size:15px; font-weight:700; color:#0A0E0C">Gold</div>
+          <div style="font-size:12px; letter-spacing:0.1em; color:rgba(10,14,12,0.7)">#C8A44D · Accent, max 10%</div>
+        </div>
+      </div>
+      <div style="display:flex; gap:16px; flex-wrap:wrap">
+        <div style="flex:1 1 160px; display:flex; flex-direction:column; justify-content:flex-end; gap:6px; height:130px; padding:18px; background:#5AA286; border:1px solid rgba(0,0,0,0.15); box-sizing:border-box">
+          <div style="font-size:14px; font-weight:700; color:#0A2019">Field Green</div>
+          <div style="font-size:11px; letter-spacing:0.08em; color:rgba(10,32,25,0.75)">#5AA286 · Charts, steps</div>
+        </div>
+        <div style="flex:1 1 160px; display:flex; flex-direction:column; justify-content:flex-end; gap:6px; height:130px; padding:18px; background:#E0C079; border:1px solid rgba(0,0,0,0.15); box-sizing:border-box">
+          <div style="font-size:14px; font-weight:700; color:#0A0E0C">Bright Gold</div>
+          <div style="font-size:11px; letter-spacing:0.08em; color:rgba(10,14,12,0.7)">#E0C079 · Links, hovers</div>
+        </div>
+        <div style="flex:1 1 160px; display:flex; flex-direction:column; justify-content:flex-end; gap:6px; height:130px; padding:18px; background:#F2F2EE; border:1px solid rgba(0,0,0,0.12); box-sizing:border-box">
+          <div style="font-size:14px; font-weight:700; color:#0A0E0C">Chalk</div>
+          <div style="font-size:11px; letter-spacing:0.08em; color:rgba(10,14,12,0.65)">#F2F2EE · Light layouts, kit</div>
+        </div>
+        <div style="flex:1 1 160px; display:flex; flex-direction:column; justify-content:flex-end; gap:6px; height:130px; padding:18px; background:#0F1A16; border:1px solid rgba(255,255,255,0.08); box-sizing:border-box">
+          <div style="font-size:14px; font-weight:700">Deep Court</div>
+          <div style="font-size:11px; letter-spacing:0.08em; color:#7C857F">#0F1A16 · Cards, panels</div>
+        </div>
+        <div style="flex:1 1 160px; display:flex; flex-direction:column; justify-content:flex-end; gap:6px; height:130px; padding:18px; background:#7C857F; border:1px solid rgba(0,0,0,0.15); box-sizing:border-box">
+          <div style="font-size:14px; font-weight:700; color:#0A0E0C">Stone</div>
+          <div style="font-size:11px; letter-spacing:0.08em; color:rgba(10,14,12,0.7)">#7C857F · Secondary text</div>
+        </div>
+      </div>
+      <div style="display:flex; gap:16px; flex-wrap:wrap; padding:22px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+        <div style="flex:1 1 240px; display:flex; flex-direction:column; gap:12px">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Sport coding — no new colours</div>
+          <div style="display:flex; flex-direction:column; gap:8px">
+            <div style="display:flex; align-items:center; gap:12px"><div style="width:34px; height:8px; background:#F2F2EE"></div><div style="font-size:13px">Badminton — Chalk on Hunter Green</div></div>
+            <div style="display:flex; align-items:center; gap:12px"><div style="width:34px; height:8px; background:#5AA286"></div><div style="font-size:13px">Tennis — Field Green on Carbon</div></div>
+            <div style="display:flex; align-items:center; gap:12px"><div style="width:34px; height:8px; background:#C8A44D"></div><div style="font-size:13px">Football — Gold on Hunter Green</div></div>
+          </div>
+        </div>
+        <div style="flex:1 1 240px; display:flex; flex-direction:column; gap:12px">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Ratio rule</div>
+          <div style="display:flex; height:26px; width:100%">
+            <div style="flex:60; background:#14342B"></div>
+            <div style="flex:25; background:#0A0E0C"></div>
+            <div style="flex:10; background:#C8A44D"></div>
+            <div style="flex:5; background:#F2F2EE"></div>
+          </div>
+          <div style="font-size:12px; line-height:1.5; color:#7C857F">60 green · 25 carbon · 10 gold · 5 chalk. Gold never fills a large area; it edges, underlines and marks the one thing that matters on the layout.</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <div style="display:flex; align-items:baseline; gap:14px; border-bottom:1px solid rgba(200,164,77,0.2); padding-bottom:12px">
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:13px; color:#C8A44D">02</div>
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 700; font-size:24px; letter-spacing:0.01em">Typography</div>
+        <div style="font-size:12px; color:#7C857F; margin-left:auto">Anybody Expanded · Archivo</div>
+      </div>
+      <div style="display:flex; gap:16px; flex-wrap:wrap">
+        <div style="flex:1 1 520px; display:flex; flex-direction:column; gap:28px; padding:32px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="display:flex; flex-direction:column; gap:10px">
+            <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Display — Anybody Expanded 800, uppercase, tight</div>
+            <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 130, 'wght' 800; font-size:52px; line-height:0.98; letter-spacing:-0.005em; color:#F2F2EE">BUILT TO<br>BE BETTER.</div>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:10px">
+            <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Heading — Anybody Expanded 700</div>
+            <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 700; font-size:30px; line-height:1.1">Winter badminton sessions</div>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:10px">
+            <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Subheading — Archivo 600, 0.28em tracking, uppercase</div>
+            <div style="font-size:14px; font-weight:600; letter-spacing:0.28em; text-transform:uppercase; color:#C8A44D">Sessions · Croydon</div>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:10px">
+            <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Body — Archivo 400, 16px / 1.6</div>
+            <div style="max-width:460px; font-size:16px; line-height:1.6; color:rgba(231,235,232,0.85); text-wrap:pretty">No experience needed. Rackets provided. Come once and you are part of it. Sessions run every week through winter, indoors, and everyone plays — beginners on the same courts as regulars.</div>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:10px">
+            <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Data / detail — Archivo 700, tabular</div>
+            <div style="display:flex; gap:28px; font-variant-numeric:tabular-nums">
+              <div style="font-size:22px; font-weight:700; color:#C8A44D">21 : 18</div>
+              <div style="font-size:22px; font-weight:700">14–18</div>
+              <div style="font-size:22px; font-weight:700">£3</div>
+            </div>
+          </div>
+        </div>
+        <div style="flex:1 1 300px; display:flex; flex-direction:column; gap:18px; padding:32px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Rules</div>
+          <div style="display:flex; flex-direction:column; gap:14px; font-size:13px; line-height:1.55; color:rgba(231,235,232,0.8)">
+            <div>Anybody Expanded is reserved for display and headings. Never set body copy in it.</div>
+            <div>Uppercase display, sentence case headings, sentence case body.</div>
+            <div>One display size per layout. If two headlines compete, cut one.</div>
+            <div>Minimum body size 16px on screen, 12pt in print.</div>
+            <div>Gold type only on green or carbon, never on chalk.</div>
+            <div>Fallback stack for systems without the brand fonts: Archivo, Helvetica Neue, Arial.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <div style="display:flex; align-items:baseline; gap:14px; border-bottom:1px solid rgba(200,164,77,0.2); padding-bottom:12px">
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:13px; color:#C8A44D">03</div>
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 700; font-size:24px; letter-spacing:0.01em">Graphic language</div>
+        <div style="font-size:12px; color:#7C857F; margin-left:auto">Everything drawn from the crest</div>
+      </div>
+      <div style="display:flex; gap:16px; flex-wrap:wrap">
+        <div style="flex:1 1 260px; display:flex; flex-direction:column; gap:16px; padding:26px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">The step rhythm</div>
+          <div style="display:flex; align-items:flex-end; height:80px"><svg width="180" height="90" style="display:block"><use href="#stepBars"></use></svg></div>
+          <div style="font-size:13px; line-height:1.5; color:rgba(231,235,232,0.75)">The three bars inside the crest, extended. Four or five ascending bars, last one gold. Used as a footer rule, a divider or a progress marker.</div>
+        </div>
+        <div style="flex:1 1 260px; display:flex; flex-direction:column; gap:16px; padding:26px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">The broken ring</div>
+          <div style="display:flex; align-items:center; justify-content:center; height:80px"><svg width="110" height="110" style="display:block"><use href="#arcDevice"></use></svg></div>
+          <div style="font-size:13px; line-height:1.5; color:rgba(231,235,232,0.75)">The crest's gapped circle, scaled up as a gold hairline. Sits oversized and cropped off the edge of posters and social tiles.</div>
+        </div>
+        <div style="flex:1 1 260px; display:flex; flex-direction:column; gap:16px; padding:26px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">The 1% rule</div>
+          <div style="display:flex; flex-direction:column; justify-content:center; gap:10px; height:80px">
+            <div style="display:flex; height:12px; width:100%; background:rgba(90,162,134,0.25)"><div style="width:1%; background:#C8A44D"></div></div>
+            <div style="display:flex; height:12px; width:100%; background:rgba(90,162,134,0.25)"><div style="width:22%; background:#C8A44D"></div></div>
+            <div style="display:flex; height:12px; width:100%; background:rgba(90,162,134,0.25)"><div style="width:64%; background:#C8A44D"></div></div>
+          </div>
+          <div style="font-size:13px; line-height:1.5; color:rgba(231,235,232,0.75)">A gold sliver on a green track. One percent, visible. Used to number sessions, weeks and progress in results content.</div>
+        </div>
+        <div style="flex:1 1 260px; display:flex; flex-direction:column; gap:16px; padding:26px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Court lines</div>
+          <div style="height:80px; background:#14342B; border:2px solid rgba(242,242,238,0.5); position:relative; box-sizing:border-box">
+            <div style="position:absolute; left:0; right:0; top:50%; height:2px; background:rgba(242,242,238,0.5)"></div>
+            <div style="position:absolute; top:0; bottom:0; left:22%; width:2px; background:rgba(242,242,238,0.28)"></div>
+            <div style="position:absolute; top:0; bottom:0; right:22%; width:2px; background:rgba(242,242,238,0.28)"></div>
+          </div>
+          <div style="font-size:13px; line-height:1.5; color:rgba(231,235,232,0.75)">Badminton and tennis court markings in chalk at low opacity. A quiet background texture for banners and event signage.</div>
+        </div>
+        <div style="flex:1 1 260px; display:flex; flex-direction:column; gap:16px; padding:26px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Gold edge frame</div>
+          <div style="height:80px; padding:8px; border:1px solid rgba(200,164,77,0.5); box-sizing:border-box">
+            <div style="width:100%; height:100%; background:#14342B; border:1px solid rgba(200,164,77,0.3); box-sizing:border-box"></div>
+          </div>
+          <div style="font-size:13px; line-height:1.5; color:rgba(231,235,232,0.75)">The crest's gold outline as a 1px inset frame, 24px from the trim. Signals a formal piece: certificates, tournament graphics, posters.</div>
+        </div>
+        <div style="flex:1 1 260px; display:flex; flex-direction:column; gap:16px; padding:26px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Arrow stack</div>
+          <div style="display:flex; flex-direction:column; justify-content:center; gap:7px; height:80px">
+            <div style="height:6px; width:36%; background:#5AA286"></div>
+            <div style="height:6px; width:58%; background:#5AA286"></div>
+            <div style="height:6px; width:80%; background:#C8A44D"></div>
+          </div>
+          <div style="font-size:13px; line-height:1.5; color:rgba(231,235,232,0.75)">Three widening rules, the last in gold. The lightest way to put movement into a text-only layout.</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <div style="display:flex; align-items:baseline; gap:14px; border-bottom:1px solid rgba(200,164,77,0.2); padding-bottom:12px">
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:13px; color:#C8A44D">04</div>
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 700; font-size:24px; letter-spacing:0.01em">Social — @1pbclub</div>
+        <div style="font-size:12px; color:#7C857F; margin-left:auto">1080 × 1080 shown at 268px</div>
+      </div>
+
+      <div style="display:flex; gap:16px; flex-wrap:wrap">
+
+        <div style="width:268px; height:268px; background:#14342B; border:1px solid rgba(200,164,77,0.2); position:relative; overflow:hidden; display:flex; flex-direction:column; justify-content:space-between; padding:22px; box-sizing:border-box">
+          <div style="position:absolute; left:-70px; bottom:-80px; opacity:0.22"><svg width="260" height="260" style="display:block"><use href="#arcDevice"></use></svg></div>
+          <svg width="34" height="34" style="display:block"><use href="#markB"></use></svg>
+          <div style="display:flex; flex-direction:column; gap:10px">
+            <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 130, 'wght' 800; font-size:34px; line-height:0.98; color:#F2F2EE">1PB IS<br>COMING</div>
+            <div style="font-size:9px; font-weight:600; letter-spacing:0.26em; text-transform:uppercase; color:#C8A44D">Croydon</div>
+          </div>
+        </div>
+
+        <div style="width:268px; height:268px; background:#0A0E0C; border:1px solid rgba(200,164,77,0.2); display:flex; flex-direction:column; gap:14px; padding:22px; box-sizing:border-box">
+          <div style="font-size:9px; font-weight:600; letter-spacing:0.26em; text-transform:uppercase; color:#C8A44D">What is 1PB?</div>
+          <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 700; font-size:19px; line-height:1.15; color:#F2F2EE">1% Better. Every day.</div>
+          <div style="font-size:11px; line-height:1.55; color:rgba(231,235,232,0.72)">A youth community that starts on the court. Sport gets you in the room. What you build after that is the point.</div>
+          <div style="margin-top:auto; display:flex; align-items:flex-end; gap:12px">
+            <svg width="70" height="36" style="display:block"><use href="#stepBars"></use></svg>
+            <div style="font-size:9px; font-weight:600; letter-spacing:0.2em; text-transform:uppercase; color:#7C857F; padding-bottom:3px">@1pbclub</div>
+          </div>
+        </div>
+
+        <div style="width:268px; height:268px; background:#14342B; border:1px solid rgba(200,164,77,0.2); display:flex; flex-direction:column; padding:0; box-sizing:border-box">
+          <div style="flex:1; display:flex; align-items:center; justify-content:center; background:#0F1A16; border-bottom:1px solid rgba(200,164,77,0.25)">
+            <div style="font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:#4A5450">Photo · players mid-rally</div>
+          </div>
+          <div style="padding:18px 20px; display:flex; flex-direction:column; gap:8px">
+            <div style="font-size:9px; font-weight:600; letter-spacing:0.24em; text-transform:uppercase; color:#C8A44D">Badminton · Session one</div>
+            <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 125, 'wght' 800; font-size:22px; line-height:1; color:#F2F2EE">DATES SOON</div>
+            <div style="font-size:10px; color:rgba(242,242,238,0.6)">Rackets provided · No experience needed</div>
+          </div>
+        </div>
+
+        <div style="width:268px; height:268px; background:#0A0E0C; border:1px solid rgba(200,164,77,0.2); display:flex; flex-direction:column; justify-content:center; gap:16px; padding:26px; box-sizing:border-box">
+          <div style="height:1px; background:rgba(200,164,77,0.4)"></div>
+          <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 700; font-size:21px; line-height:1.2; color:#F2F2EE">You do not need to be good. You need to turn up.</div>
+          <div style="height:1px; background:rgba(200,164,77,0.4)"></div>
+          <div style="display:flex; align-items:center; gap:10px">
+            <svg width="20" height="20" style="display:block"><use href="#markB"></use></svg>
+            <div style="font-size:9px; font-weight:600; letter-spacing:0.24em; text-transform:uppercase; color:#C8A44D">1% Better</div>
+          </div>
+        </div>
+
+        <div style="width:268px; height:268px; background:#14342B; border:1px solid rgba(200,164,77,0.2); position:relative; overflow:hidden; display:flex; flex-direction:column; justify-content:space-between; padding:22px; box-sizing:border-box">
+          <div style="position:absolute; inset:14px; border:1px solid rgba(200,164,77,0.35); pointer-events:none"></div>
+          <div style="display:flex; justify-content:space-between; align-items:flex-start">
+            <div style="font-size:9px; font-weight:600; letter-spacing:0.24em; text-transform:uppercase; color:#C8A44D">Tournament</div>
+            <svg width="26" height="26" style="display:block"><use href="#markB"></use></svg>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:8px">
+            <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 130, 'wght' 800; font-size:27px; line-height:0.98; color:#F2F2EE">1PB WINTER<br>OPEN</div>
+            <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:rgba(242,242,238,0.65)">Singles &amp; doubles · 32 places</div>
+          </div>
+        </div>
+
+        <div style="width:268px; height:268px; background:#0A0E0C; border:1px solid rgba(200,164,77,0.2); display:flex; flex-direction:column; gap:14px; padding:22px; box-sizing:border-box">
+          <div style="font-size:9px; font-weight:600; letter-spacing:0.26em; text-transform:uppercase; color:#C8A44D">Results · Week 04</div>
+          <div style="display:flex; flex-direction:column; gap:9px; font-variant-numeric:tabular-nums">
+            <div style="display:flex; justify-content:space-between; align-items:baseline; padding-bottom:8px; border-bottom:1px solid rgba(255,255,255,0.08)">
+              <div style="font-size:13px; font-weight:600">A. Okafor</div>
+              <div style="font-size:14px; font-weight:700; color:#C8A44D">21 · 18</div>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:baseline; padding-bottom:8px; border-bottom:1px solid rgba(255,255,255,0.08)">
+              <div style="font-size:13px; font-weight:600">J. Mensah</div>
+              <div style="font-size:14px; font-weight:700; color:#C8A44D">21 · 15</div>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:baseline; padding-bottom:8px; border-bottom:1px solid rgba(255,255,255,0.08)">
+              <div style="font-size:13px; font-weight:600">S. Nowak</div>
+              <div style="font-size:14px; font-weight:700; color:#C8A44D">19 · 21</div>
+            </div>
+          </div>
+          <div style="margin-top:auto; font-size:10px; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Full ladder in bio</div>
+        </div>
+
+        <div style="width:268px; height:268px; background:#0F1A16; border:1px solid rgba(200,164,77,0.2); display:flex; flex-direction:column; box-sizing:border-box">
+          <div style="flex:1; display:flex; align-items:center; justify-content:center; background:#14342B">
+            <div style="font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:rgba(242,242,238,0.35)">Portrait · member, court</div>
+          </div>
+          <div style="padding:16px 20px; display:flex; align-items:center; gap:14px; border-top:1px solid rgba(200,164,77,0.3)">
+            <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 125, 'wght' 800; font-size:17px; color:#C8A44D">01</div>
+            <div style="display:flex; flex-direction:column; gap:3px">
+              <div style="font-size:13px; font-weight:700; color:#F2F2EE">Amara, 16</div>
+              <div style="font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:#7C857F">Member since session one</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="width:268px; height:268px; background:#C8A44D; border:1px solid rgba(0,0,0,0.15); display:flex; flex-direction:column; justify-content:space-between; padding:22px; box-sizing:border-box">
+          <div style="font-size:9px; font-weight:600; letter-spacing:0.26em; text-transform:uppercase; color:rgba(10,14,12,0.6)">Community notice</div>
+          <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 125, 'wght' 800; font-size:26px; line-height:1; color:#14342B">TENNIS<br>THIS SPRING</div>
+          <div style="display:flex; align-items:center; gap:10px; color:#14342B">
+            <svg width="22" height="22" style="display:block"><use href="#markBMono"></use></svg>
+            <div style="font-size:10px; font-weight:700; letter-spacing:0.2em; text-transform:uppercase">@1pbclub</div>
+          </div>
+        </div>
+
+        <div style="width:268px; height:268px; background:#0A0E0C; border:1px solid rgba(200,164,77,0.2); display:flex; flex-direction:column; gap:12px; padding:22px; box-sizing:border-box">
+          <div style="font-size:9px; font-weight:600; letter-spacing:0.26em; text-transform:uppercase; color:#C8A44D">Behind the scenes</div>
+          <div style="flex:1; display:flex; gap:8px">
+            <div style="flex:1; background:#14342B; display:flex; align-items:flex-end; padding:8px; box-sizing:border-box"><div style="font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:rgba(242,242,238,0.4)">Setting up nets</div></div>
+            <div style="flex:1; display:flex; flex-direction:column; gap:8px">
+              <div style="flex:1; background:#0F1A16; display:flex; align-items:flex-end; padding:8px; box-sizing:border-box"><div style="font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:#4A5450">Kit boxes</div></div>
+              <div style="flex:1; background:#0F1A16; display:flex; align-items:flex-end; padding:8px; box-sizing:border-box"><div style="font-size:8px; letter-spacing:0.14em; text-transform:uppercase; color:#4A5450">Coaches, 6am</div></div>
+            </div>
+          </div>
+          <div style="font-size:11px; line-height:1.5; color:rgba(231,235,232,0.7)">Two hours before anyone plays.</div>
+        </div>
+
+        <div style="width:268px; height:268px; background:#14342B; border:1px solid rgba(200,164,77,0.2); display:flex; flex-direction:column; justify-content:center; gap:18px; padding:26px; box-sizing:border-box">
+          <div style="font-size:9px; font-weight:600; letter-spacing:0.26em; text-transform:uppercase; color:#C8A44D">Event · Launch night</div>
+          <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 130, 'wght' 800; font-size:30px; line-height:0.98; color:#F2F2EE">FIRST<br>SESSION</div>
+          <div style="display:flex; flex-direction:column; gap:6px; font-size:11px; color:rgba(242,242,238,0.75)">
+            <div style="display:flex; justify-content:space-between; padding-bottom:5px; border-bottom:1px solid rgba(200,164,77,0.25)"><span>Where</span><span style="font-weight:700; color:#F2F2EE">Croydon</span></div>
+            <div style="display:flex; justify-content:space-between; padding-bottom:5px; border-bottom:1px solid rgba(200,164,77,0.25)"><span>Date</span><span style="font-weight:700; color:#F2F2EE">Announced soon</span></div>
+            <div style="display:flex; justify-content:space-between"><span>Ages</span><span style="font-weight:700; color:#F2F2EE">14–18</span></div>
+          </div>
+        </div>
+
+        <div style="width:268px; height:268px; background:#0F1A16; border:1px solid rgba(200,164,77,0.2); display:flex; flex-direction:column; justify-content:space-between; padding:24px; box-sizing:border-box">
+          <div style="display:flex; height:10px; background:rgba(90,162,134,0.25)"><div style="width:1%; background:#C8A44D"></div></div>
+          <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 700; font-size:20px; line-height:1.18; color:#F2F2EE">One percent is small enough that you have no excuse.</div>
+          <div style="font-size:9px; font-weight:600; letter-spacing:0.24em; text-transform:uppercase; color:#C8A44D">Built to be better.</div>
+        </div>
+
+        <div style="width:268px; height:268px; background:#0A0E0C; border:1px solid rgba(200,164,77,0.2); position:relative; overflow:hidden; display:flex; flex-direction:column; justify-content:flex-end; gap:12px; padding:24px; box-sizing:border-box">
+          <div style="position:absolute; inset:0; background:#14342B; opacity:0.35"></div>
+          <div style="position:absolute; right:-60px; top:-40px; opacity:0.3"><svg width="220" height="220" style="display:block"><use href="#arcDevice"></use></svg></div>
+          <div style="position:relative; font-size:9px; font-weight:600; letter-spacing:0.26em; text-transform:uppercase; color:#C8A44D">Tennis · Spring</div>
+          <div style="position:relative; font-family:Anybody, sans-serif; font-variation-settings:'wdth' 130, 'wght' 800; font-size:31px; line-height:0.98; color:#F2F2EE">OUTDOOR<br>THIS SPRING</div>
+          <div style="position:relative; font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:rgba(242,242,238,0.6)">Same community. New court.</div>
+        </div>
+
+      </div>
+
+      <div style="display:flex; gap:16px; flex-wrap:wrap">
+        <div style="flex:1 1 300px; display:flex; flex-direction:column; gap:14px; padding:26px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Feed system</div>
+          <div style="font-size:13px; line-height:1.6; color:rgba(231,235,232,0.8)">Nine-tile rhythm: photo, type, photo, quote, photo, results, photo, notice, photo. Photography always sits on Hunter Green or Carbon, never on Gold. Crest top-left or bottom-right, never both. One gold element per tile.</div>
+        </div>
+        <div style="flex:1 1 300px; display:flex; flex-direction:column; gap:14px; padding:26px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Stories &amp; TikTok — 1080 × 1920</div>
+          <div style="display:flex; gap:12px">
+            <div style="width:80px; height:142px; background:#14342B; border:1px solid rgba(200,164,77,0.25); display:flex; flex-direction:column; justify-content:space-between; padding:10px; box-sizing:border-box">
+              <svg width="16" height="16" style="display:block"><use href="#markB"></use></svg>
+              <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 125, 'wght' 800; font-size:12px; line-height:1; color:#F2F2EE">DATES<br>SOON</div>
+            </div>
+            <div style="width:80px; height:142px; background:#0A0E0C; border:1px solid rgba(200,164,77,0.25); display:flex; flex-direction:column; box-sizing:border-box">
+              <div style="flex:1; background:#0F1A16"></div>
+              <div style="height:34px; display:flex; align-items:center; padding:0 8px; border-top:1px solid rgba(200,164,77,0.3)"><div style="font-size:8px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#C8A44D">Rally of the week</div></div>
+            </div>
+            <div style="flex:1; font-size:12px; line-height:1.55; color:rgba(231,235,232,0.75)">Safe zone: keep type inside the middle 70% vertically. Captions bottom-left, above the platform UI. Crest at 6% of frame height.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <div style="display:flex; align-items:baseline; gap:14px; border-bottom:1px solid rgba(200,164,77,0.2); padding-bottom:12px">
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:13px; color:#C8A44D">05</div>
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 700; font-size:24px; letter-spacing:0.01em">Clothing</div>
+        <div style="font-size:12px; color:#7C857F; margin-left:auto">Green base · gold embroidery</div>
+      </div>
+      <div style="display:flex; gap:16px; flex-wrap:wrap">
+        <div style="flex:1 1 250px; display:flex; flex-direction:column; gap:0; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="height:190px; background:#14342B; position:relative; display:flex; align-items:center; justify-content:center">
+            <div style="position:absolute; left:34px; top:44px; color:#C8A44D"><svg width="30" height="30" style="display:block"><use href="#markBMono"></use></svg></div>
+            <div style="font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:rgba(242,242,238,0.3)">T-shirt front</div>
+          </div>
+          <div style="padding:20px; display:flex; flex-direction:column; gap:8px">
+            <div style="font-size:14px; font-weight:700">T-shirt</div>
+            <div style="font-size:12px; line-height:1.55; color:rgba(231,235,232,0.72)">Hunter Green heavyweight cotton. Crest embroidered left chest at 55mm in gold thread. Back: "BUILT TO BE BETTER." across the shoulders, chalk, 40mm cap height. Nothing else.</div>
+          </div>
+        </div>
+        <div style="flex:1 1 250px; display:flex; flex-direction:column; gap:0; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="height:190px; background:#0A0E0C; position:relative; display:flex; align-items:center; justify-content:center">
+            <div style="position:absolute; top:52px; left:0; right:0; text-align:center; font-family:Anybody, sans-serif; font-variation-settings:'wdth' 130, 'wght' 800; font-size:26px; color:#C8A44D">1PB</div>
+            <div style="position:absolute; bottom:36px; left:0; right:0; text-align:center; font-size:9px; font-weight:600; letter-spacing:0.3em; text-transform:uppercase; color:rgba(242,242,238,0.5)">1% Better</div>
+          </div>
+          <div style="padding:20px; display:flex; flex-direction:column; gap:8px">
+            <div style="font-size:14px; font-weight:700">Hoodie</div>
+            <div style="font-size:12px; line-height:1.55; color:rgba(231,235,232,0.72)">Carbon or Hunter Green, heavy fleece. Centre-chest 1PB wordmark in gold, 90mm wide. Gold tipping on the drawcords. Crest on the left sleeve, small.</div>
+          </div>
+        </div>
+        <div style="flex:1 1 250px; display:flex; flex-direction:column; gap:0; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="height:190px; background:#14342B; position:relative; display:flex; align-items:center; justify-content:center; overflow:hidden">
+            <div style="position:absolute; top:0; bottom:0; left:28%; width:5px; background:#C8A44D"></div>
+            <div style="position:absolute; top:0; bottom:0; left:33%; width:2px; background:rgba(242,242,238,0.5)"></div>
+            <div style="position:absolute; right:30px; top:40px; color:#C8A44D"><svg width="24" height="24" style="display:block"><use href="#markBMono"></use></svg></div>
+            <div style="font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:rgba(242,242,238,0.3)">Tracksuit</div>
+          </div>
+          <div style="padding:20px; display:flex; flex-direction:column; gap:8px">
+            <div style="font-size:14px; font-weight:700">Tracksuit</div>
+            <div style="font-size:12px; line-height:1.55; color:rgba(231,235,232,0.72)">Hunter Green top and bottom. One gold side stripe with a thin chalk line beside it, running the full leg and sleeve. Crest right chest, gold. Wordmark on the lower leg only.</div>
+          </div>
+        </div>
+        <div style="flex:1 1 250px; display:flex; flex-direction:column; gap:0; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="height:190px; background:#F2F2EE; position:relative; display:flex; align-items:center; justify-content:center">
+            <div style="position:absolute; left:34px; top:44px; color:#14342B"><svg width="28" height="28" style="display:block"><use href="#markBMono"></use></svg></div>
+            <div style="position:absolute; bottom:0; left:0; right:0; height:10px; background:#14342B"></div>
+            <div style="position:absolute; bottom:10px; left:0; right:0; height:3px; background:#C8A44D"></div>
+            <div style="font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:rgba(10,14,12,0.35)">Training top</div>
+          </div>
+          <div style="padding:20px; display:flex; flex-direction:column; gap:8px">
+            <div style="font-size:14px; font-weight:700">Training top</div>
+            <div style="font-size:12px; line-height:1.55; color:rgba(231,235,232,0.72)">Chalk technical fabric for indoor badminton — reads clearly on court and in photos. Green hem band with a gold line. Crest in Hunter Green, left chest.</div>
+          </div>
+        </div>
+        <div style="flex:1 1 250px; display:flex; flex-direction:column; gap:0; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="height:190px; background:#14342B; position:relative; display:flex; align-items:center; justify-content:center">
+            <div style="position:absolute; left:26px; top:38px; color:#C8A44D"><svg width="24" height="24" style="display:block"><use href="#markBMono"></use></svg></div>
+            <div style="position:absolute; right:26px; top:38px; font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:14px; color:#C8A44D">1PB</div>
+            <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 130, 'wght' 800; font-size:56px; color:rgba(242,242,238,0.9); line-height:1">07</div>
+          </div>
+          <div style="padding:20px; display:flex; flex-direction:column; gap:8px">
+            <div style="font-size:14px; font-weight:700">Sports jersey</div>
+            <div style="font-size:12px; line-height:1.55; color:rgba(231,235,232,0.72)">Crest left chest, wordmark right chest, squad number centred in chalk. Surname above the number on the back in Archivo 700, 28mm. Gold collar trim.</div>
+          </div>
+        </div>
+        <div style="flex:1 1 250px; display:flex; flex-direction:column; gap:0; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="height:190px; background:#0A0E0C; position:relative; display:flex; align-items:center; justify-content:center">
+            <div style="width:130px; height:64px; border-radius:64px 64px 0 0; background:#14342B; border:1px solid rgba(200,164,77,0.35); display:flex; align-items:flex-end; justify-content:center; padding-bottom:12px; box-sizing:border-box">
+              <div style="color:#C8A44D"><svg width="26" height="26" style="display:block"><use href="#markBMono"></use></svg></div>
+            </div>
+          </div>
+          <div style="padding:20px; display:flex; flex-direction:column; gap:8px">
+            <div style="font-size:14px; font-weight:700">Cap</div>
+            <div style="font-size:12px; line-height:1.55; color:rgba(231,235,232,0.72)">Hunter Green six-panel, gold embroidered crest front-centre at 45mm. "1% BETTER" in small gold text on the back closure. No side prints.</div>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex; gap:16px; flex-wrap:wrap; padding:24px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+        <div style="flex:1 1 260px; font-size:13px; line-height:1.6; color:rgba(231,235,232,0.8)"><strong style="color:#F2F2EE">Embroidery.</strong> Use the single-colour crest, never the two-tone version. Minimum 40mm wide. Gold thread on green, green thread on chalk. Satin stitch on the ring, fill on the bars.</div>
+        <div style="flex:1 1 260px; font-size:13px; line-height:1.6; color:rgba(231,235,232,0.8)">One brand element per garment panel. Crest or wordmark, not both on the same side. Wearable first: if it would not be worn without the logo, redesign it.</div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <div style="display:flex; align-items:baseline; gap:14px; border-bottom:1px solid rgba(200,164,77,0.2); padding-bottom:12px">
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:13px; color:#C8A44D">06</div>
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 700; font-size:24px; letter-spacing:0.01em">Event branding</div>
+        <div style="font-size:12px; color:#7C857F; margin-left:auto">Croydon · sessions, tournaments, signage</div>
+      </div>
+      <div style="display:flex; gap:16px; flex-wrap:wrap; align-items:flex-start">
+
+        <div style="width:270px; display:flex; flex-direction:column; gap:10px">
+          <div style="height:382px; background:#14342B; border:1px solid rgba(200,164,77,0.25); position:relative; overflow:hidden; display:flex; flex-direction:column; justify-content:space-between; padding:26px; box-sizing:border-box">
+            <div style="position:absolute; inset:12px; border:1px solid rgba(200,164,77,0.3); pointer-events:none"></div>
+            <div style="position:absolute; left:-100px; bottom:-120px; opacity:0.18"><svg width="330" height="330" style="display:block"><use href="#arcDevice"></use></svg></div>
+            <div style="position:relative; display:flex; align-items:center; gap:12px">
+              <svg width="30" height="30" style="display:block"><use href="#markB"></use></svg>
+              <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 125, 'wght' 800; font-size:17px; color:#C8A44D">1PB</div>
+            </div>
+            <div style="position:relative; display:flex; flex-direction:column; gap:14px">
+              <div style="font-size:9px; font-weight:600; letter-spacing:0.26em; text-transform:uppercase; color:#C8A44D">Winter badminton · Croydon</div>
+              <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 130, 'wght' 800; font-size:38px; line-height:0.95; color:#F2F2EE">BADMINTON<br>IN<br>CROYDON</div>
+              <div style="font-size:11px; line-height:1.5; color:rgba(242,242,238,0.7)">Ages 14–18 · Rackets provided<br>Croydon · Dates announced soon</div>
+            </div>
+            <div style="position:relative; display:flex; align-items:flex-end; justify-content:space-between">
+              <svg width="72" height="36" style="display:block"><use href="#stepBars"></use></svg>
+              <div style="font-size:9px; font-weight:600; letter-spacing:0.2em; text-transform:uppercase; color:#C8A44D">@1pbclub</div>
+            </div>
+          </div>
+          <div style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#7C857F">Poster · A3 / A2</div>
+        </div>
+
+        <div style="width:150px; display:flex; flex-direction:column; gap:10px">
+          <div style="height:382px; background:#0A0E0C; border:1px solid rgba(200,164,77,0.25); display:flex; flex-direction:column; justify-content:space-between; align-items:center; padding:22px 16px; box-sizing:border-box; text-align:center">
+            <svg width="42" height="42" style="display:block"><use href="#markB"></use></svg>
+            <div style="display:flex; flex-direction:column; gap:12px">
+              <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 130, 'wght' 800; font-size:22px; line-height:0.98; color:#F2F2EE">BUILT<br>TO BE<br>BETTER.</div>
+              <div style="height:1px; background:rgba(200,164,77,0.4)"></div>
+              <div style="font-size:9px; line-height:1.5; color:rgba(231,235,232,0.65)">Badminton<br>Tennis<br>Football</div>
+            </div>
+            <div style="font-size:8px; font-weight:600; letter-spacing:0.2em; text-transform:uppercase; color:#C8A44D">1pbclub.co.uk</div>
+          </div>
+          <div style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#7C857F">Pull-up banner</div>
+        </div>
+
+        <div style="flex:1 1 300px; display:flex; flex-direction:column; gap:16px">
+          <div style="display:flex; flex-direction:column; gap:10px">
+            <div style="height:76px; background:#14342B; border:1px solid rgba(200,164,77,0.25); display:flex; align-items:center; justify-content:space-between; padding:0 22px; box-sizing:border-box">
+              <div style="display:flex; align-items:center; gap:14px">
+                <svg width="34" height="34" style="display:block"><use href="#markB"></use></svg>
+                <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 130, 'wght' 800; font-size:26px; color:#C8A44D">1PB</div>
+              </div>
+              <div style="font-size:10px; font-weight:600; letter-spacing:0.3em; text-transform:uppercase; color:rgba(242,242,238,0.75)">Built to be better.</div>
+              <svg width="80" height="34" style="display:block"><use href="#stepBars"></use></svg>
+            </div>
+            <div style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#7C857F">Court banner · 3000 × 600mm, read at 20m</div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:10px">
+            <div style="background:#0F1A16; border:1px solid rgba(200,164,77,0.25); padding:20px 22px; display:flex; flex-direction:column; gap:14px">
+              <div style="display:flex; justify-content:space-between; align-items:center">
+                <div style="font-size:9px; font-weight:600; letter-spacing:0.26em; text-transform:uppercase; color:#C8A44D">1PB Winter Open · Final</div>
+                <svg width="22" height="22" style="display:block"><use href="#markB"></use></svg>
+              </div>
+              <div style="display:flex; align-items:center; gap:20px">
+                <div style="flex:1; display:flex; flex-direction:column; gap:4px">
+                  <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:19px; color:#F2F2EE">OKAFOR</div>
+                  <div style="font-size:10px; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Court 1</div>
+                </div>
+                <div style="display:flex; gap:10px; font-variant-numeric:tabular-nums; font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:26px; color:#C8A44D">21<span style="color:#4A5450">·</span>18</div>
+                <div style="flex:1; display:flex; flex-direction:column; gap:4px; text-align:right">
+                  <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:19px; color:#F2F2EE">MENSAH</div>
+                  <div style="font-size:10px; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Court 1</div>
+                </div>
+              </div>
+            </div>
+            <div style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#7C857F">Tournament graphic · scoreline template</div>
+          </div>
+
+          <div style="display:flex; gap:16px; flex-wrap:wrap">
+            <div style="flex:1 1 200px; display:flex; flex-direction:column; gap:10px">
+              <div style="height:132px; background:#0A0E0C; border:1px solid rgba(200,164,77,0.25); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; padding:16px; box-sizing:border-box; text-align:center">
+                <div style="font-size:8px; font-weight:600; letter-spacing:0.24em; text-transform:uppercase; color:#C8A44D">Certificate of progress</div>
+                <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 125, 'wght' 800; font-size:15px; color:#F2F2EE">AMARA OKAFOR</div>
+                <div style="height:1px; width:60%; background:rgba(200,164,77,0.4)"></div>
+                <div style="font-size:9px; color:#7C857F">1PB Winter Open · Croydon</div>
+              </div>
+              <div style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#7C857F">Certificate · A4 landscape, gold inset frame</div>
+            </div>
+            <div style="flex:1 1 200px; display:flex; flex-direction:column; gap:10px">
+              <div style="height:132px; display:flex; gap:10px">
+                <div style="flex:1; background:#C8A44D; display:flex; flex-direction:column; justify-content:space-between; padding:14px; box-sizing:border-box">
+                  <div style="color:#14342B"><svg width="20" height="20" style="display:block"><use href="#markBMono"></use></svg></div>
+                  <div style="font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#14342B">Staff</div>
+                </div>
+                <div style="flex:1; background:#14342B; border:1px solid rgba(200,164,77,0.3); display:flex; flex-direction:column; justify-content:space-between; padding:14px; box-sizing:border-box">
+                  <div style="font-size:8px; font-weight:600; letter-spacing:0.2em; text-transform:uppercase; color:#C8A44D">This way</div>
+                  <div style="display:flex; flex-direction:column; gap:4px">
+                    <div style="height:4px; width:40%; background:#5AA286"></div>
+                    <div style="height:4px; width:70%; background:#C8A44D"></div>
+                  </div>
+                </div>
+              </div>
+              <div style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#7C857F">Volunteer tee · gold, green crest — spot the team instantly. Signage: arrow stack + one word</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <div style="display:flex; align-items:baseline; gap:14px; border-bottom:1px solid rgba(200,164,77,0.2); padding-bottom:12px">
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:13px; color:#C8A44D">07</div>
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 700; font-size:24px; letter-spacing:0.01em">Photography &amp; video</div>
+        <div style="font-size:12px; color:#7C857F; margin-left:auto">Real over staged</div>
+      </div>
+      <div style="display:flex; gap:16px; flex-wrap:wrap">
+        <div style="flex:1 1 340px; display:flex; flex-direction:column; gap:16px; padding:28px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Look</div>
+          <div style="display:flex; flex-direction:column; gap:12px; font-size:13px; line-height:1.6; color:rgba(231,235,232,0.82)">
+            <div>Available light, indoor sports hall, no flash. Slight underexposure so greens stay deep and gold reads warm.</div>
+            <div>Grade: cool shadows, warm highlights. Blacks lifted slightly, never crushed. No heavy filters, no orange-teal.</div>
+            <div>Mid-action and immediately after: the reach, the reset, the reaction. Faces over feet.</div>
+            <div>Kit visible but not posed. Wide shots that show how many people are in the room.</div>
+            <div>Everyone photographed is a real member. Consent recorded for under-18s before anything is posted.</div>
+          </div>
+        </div>
+        <div style="flex:1 1 340px; display:flex; flex-direction:column; gap:16px; padding:28px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Shot list per session</div>
+          <div style="display:flex; flex-direction:column; gap:10px; font-size:13px; line-height:1.5; color:rgba(231,235,232,0.82)">
+            <div style="display:flex; gap:14px"><span style="color:#C8A44D; font-weight:700; min-width:22px">01</span>Wide of the full hall, courts busy</div>
+            <div style="display:flex; gap:14px"><span style="color:#C8A44D; font-weight:700; min-width:22px">02</span>Two portraits, eye level, plain wall</div>
+            <div style="display:flex; gap:14px"><span style="color:#C8A44D; font-weight:700; min-width:22px">03</span>One rally in slow motion, 120fps</div>
+            <div style="display:flex; gap:14px"><span style="color:#C8A44D; font-weight:700; min-width:22px">04</span>Detail: grip, shuttle, scoreboard</div>
+            <div style="display:flex; gap:14px"><span style="color:#C8A44D; font-weight:700; min-width:22px">05</span>Group at the end, everyone in frame</div>
+            <div style="display:flex; gap:14px"><span style="color:#C8A44D; font-weight:700; min-width:22px">06</span>One quiet moment: laces, water, bench</div>
+          </div>
+        </div>
+        <div style="flex:1 1 260px; display:flex; flex-direction:column; gap:16px; padding:28px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Video covers &amp; treatment</div>
+          <div style="display:flex; gap:12px">
+            <div style="width:88px; height:156px; background:#14342B; border:1px solid rgba(200,164,77,0.25); display:flex; flex-direction:column; justify-content:flex-end; gap:8px; padding:12px; box-sizing:border-box">
+              <div style="height:2px; width:60%; background:#C8A44D"></div>
+              <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 125, 'wght' 800; font-size:13px; line-height:1; color:#F2F2EE">FIRST<br>SESSION</div>
+            </div>
+            <div style="flex:1; font-size:12px; line-height:1.55; color:rgba(231,235,232,0.78)">Covers: one photo, a gold hairline, two or three words of Anybody Expanded bottom-left. Crest small, top-left. Captions in Archivo 600, chalk, never platform default. Cut on movement, no transitions, no gradients over footage.</div>
+          </div>
+        </div>
+      </div>
+      <div style="padding:18px 22px; background:#14342B; border:1px solid rgba(200,164,77,0.22); font-size:13px; line-height:1.6; color:rgba(242,242,238,0.85)">Note: the placeholder blocks above show framing and crop, not final imagery. Real session photography should replace them — I can lay it into these templates once you have it.</div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <div style="display:flex; align-items:baseline; gap:14px; border-bottom:1px solid rgba(200,164,77,0.2); padding-bottom:12px">
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:13px; color:#C8A44D">08</div>
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 700; font-size:24px; letter-spacing:0.01em">Brand voice</div>
+        <div style="font-size:12px; color:#7C857F; margin-left:auto">Confident · direct · welcoming</div>
+      </div>
+      <div style="display:flex; gap:16px; flex-wrap:wrap">
+        <div style="flex:1 1 320px; display:flex; flex-direction:column; gap:18px; padding:28px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">How we sound</div>
+          <div style="display:flex; flex-direction:column; gap:12px; font-size:13px; line-height:1.6; color:rgba(231,235,232,0.82)">
+            <div>Short sentences. Second person. Say the thing, then stop.</div>
+            <div>Invite, never sell. "Come down" beats "Sign up now".</div>
+            <div>Specific over inspirational: a time, a place, a score, a name.</div>
+            <div>Talk to a 15 year old like an adult who respects them.</div>
+            <div>Faith and discipline show up as behaviour, not sermons.</div>
+          </div>
+          <div style="display:flex; gap:16px; padding-top:16px; border-top:1px solid rgba(200,164,77,0.16)">
+            <div style="flex:1; display:flex; flex-direction:column; gap:8px">
+              <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#5AA286">We say</div>
+              <div style="font-size:12px; line-height:1.55; color:rgba(231,235,232,0.8)">Come down.<br>Everyone plays.<br>Bring a mate.<br>Built to be better.</div>
+            </div>
+            <div style="flex:1; display:flex; flex-direction:column; gap:8px">
+              <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#8B4A3F">We don't</div>
+              <div style="font-size:12px; line-height:1.55; color:#7C857F">Unlock your potential.<br>Empowering the youth.<br>Join the movement today!!<br>Grind. No days off.</div>
+            </div>
+          </div>
+        </div>
+        <div style="flex:1 1 320px; display:flex; flex-direction:column; gap:18px; padding:28px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Example captions</div>
+          <div style="display:flex; flex-direction:column; gap:14px">
+            <div style="padding-left:14px; border-left:2px solid #C8A44D; font-size:13px; line-height:1.55">First session is in Croydon. Date drops soon. Rackets are on us. You just need to show up.</div>
+            <div style="padding-left:14px; border-left:2px solid #C8A44D; font-size:13px; line-height:1.55">Nobody in that room was good on week one. That is the whole point.</div>
+            <div style="padding-left:14px; border-left:2px solid #C8A44D; font-size:13px; line-height:1.55">21–18. Third time these two have met. Amara takes it.</div>
+            <div style="padding-left:14px; border-left:2px solid #C8A44D; font-size:13px; line-height:1.55">One percent is small enough that you have no excuse, and big enough that a year from now you will not recognise yourself.</div>
+            <div style="padding-left:14px; border-left:2px solid #C8A44D; font-size:13px; line-height:1.55">Tennis starts in the spring. Same people, outdoors. Tell someone who needs it.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <div style="display:flex; align-items:baseline; gap:14px; border-bottom:1px solid rgba(200,164,77,0.2); padding-bottom:12px">
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:13px; color:#C8A44D">09</div>
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 700; font-size:24px; letter-spacing:0.01em">Values &amp; the journey</div>
+        <div style="font-size:12px; color:#7C857F; margin-left:auto">Sport is the vehicle, not the purpose</div>
+      </div>
+      <div style="display:flex; gap:16px; flex-wrap:wrap">
+        <div style="flex:1 1 300px; display:flex; flex-direction:column; gap:0; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="display:flex; align-items:baseline; gap:16px; padding:20px 24px; border-bottom:1px solid rgba(255,255,255,0.06)">
+            <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:15px; color:#C8A44D; min-width:104px">1% BETTER</div>
+            <div style="font-size:13px; line-height:1.5; color:rgba(231,235,232,0.8)">Small, repeatable, unglamorous progress. The standard, not the slogan.</div>
+          </div>
+          <div style="display:flex; align-items:baseline; gap:16px; padding:20px 24px; border-bottom:1px solid rgba(255,255,255,0.06)">
+            <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:15px; color:#C8A44D; min-width:104px">SPORT</div>
+            <div style="font-size:13px; line-height:1.5; color:rgba(231,235,232,0.8)">The door in. Badminton, then tennis, then football and more.</div>
+          </div>
+          <div style="display:flex; align-items:baseline; gap:16px; padding:20px 24px; border-bottom:1px solid rgba(255,255,255,0.06)">
+            <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:15px; color:#C8A44D; min-width:104px">COMMUNITY</div>
+            <div style="font-size:13px; line-height:1.5; color:rgba(231,235,232,0.8)">You are known by name from your first session.</div>
+          </div>
+          <div style="display:flex; align-items:baseline; gap:16px; padding:20px 24px; border-bottom:1px solid rgba(255,255,255,0.06)">
+            <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:15px; color:#C8A44D; min-width:104px">DISCIPLINE</div>
+            <div style="font-size:13px; line-height:1.5; color:rgba(231,235,232,0.8)">Turning up on the week you do not feel like it.</div>
+          </div>
+          <div style="display:flex; align-items:baseline; gap:16px; padding:20px 24px; border-bottom:1px solid rgba(255,255,255,0.06)">
+            <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:15px; color:#C8A44D; min-width:104px">GROWTH</div>
+            <div style="font-size:13px; line-height:1.5; color:rgba(231,235,232,0.8)">On the court and off it. Character counts the same as skill.</div>
+          </div>
+          <div style="display:flex; align-items:baseline; gap:16px; padding:20px 24px; border-bottom:1px solid rgba(255,255,255,0.06)">
+            <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:15px; color:#C8A44D; min-width:104px">OPPORTUNITY</div>
+            <div style="font-size:13px; line-height:1.5; color:rgba(231,235,232,0.8)">Business, careers and enterprise, opened through the people you meet here.</div>
+          </div>
+          <div style="display:flex; align-items:baseline; gap:16px; padding:20px 24px">
+            <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:15px; color:#C8A44D; min-width:104px">FAITH</div>
+            <div style="font-size:13px; line-height:1.5; color:rgba(231,235,232,0.8)">Quiet, consistent, lived out in how people are treated. Never a condition of entry.</div>
+          </div>
+        </div>
+        <div style="flex:1 1 260px; display:flex; flex-direction:column; gap:0; padding:32px 28px; background:#14342B; border:1px solid rgba(200,164,77,0.25)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#C8A44D; padding-bottom:22px">The journey</div>
+          <div style="display:flex; flex-direction:column; gap:0">
+            <div style="display:flex; align-items:center; gap:16px"><div style="width:22px; height:5px; background:#5AA286"></div><div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 125, 'wght' 800; font-size:21px; color:rgba(242,242,238,0.65)">SPORT</div></div>
+            <div style="width:1px; height:26px; background:rgba(200,164,77,0.35); margin-left:10px"></div>
+            <div style="display:flex; align-items:center; gap:16px"><div style="width:38px; height:5px; background:#5AA286"></div><div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 125, 'wght' 800; font-size:21px; color:rgba(242,242,238,0.78)">COMMUNITY</div></div>
+            <div style="width:1px; height:26px; background:rgba(200,164,77,0.35); margin-left:10px"></div>
+            <div style="display:flex; align-items:center; gap:16px"><div style="width:54px; height:5px; background:#5AA286"></div><div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 125, 'wght' 800; font-size:21px; color:#F2F2EE">GROWTH</div></div>
+            <div style="width:1px; height:26px; background:rgba(200,164,77,0.35); margin-left:10px"></div>
+            <div style="display:flex; align-items:center; gap:16px"><div style="width:70px; height:5px; background:#C8A44D"></div><div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 125, 'wght' 800; font-size:21px; color:#C8A44D">OPPORTUNITY</div></div>
+          </div>
+          <div style="font-size:13px; line-height:1.6; color:rgba(242,242,238,0.7); padding-top:26px; margin-top:auto">Every piece of 1PB communication should sit somewhere on this ladder. If a post only ever says "come and play", the brand has stopped halfway.</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <div style="display:flex; align-items:baseline; gap:14px; border-bottom:1px solid rgba(200,164,77,0.2); padding-bottom:12px">
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:13px; color:#C8A44D">10</div>
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 700; font-size:24px; letter-spacing:0.01em">Using the identity</div>
+        <div style="font-size:12px; color:#7C857F; margin-left:auto">Quick reference</div>
+      </div>
+      <div style="display:flex; gap:16px; flex-wrap:wrap">
+        <div style="flex:1 1 240px; display:flex; flex-direction:column; gap:16px; padding:26px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Clear space &amp; minimum size</div>
+          <div style="display:flex; align-items:center; gap:18px">
+            <div style="padding:14px; border:1px dashed rgba(200,164,77,0.35)"><svg width="54" height="54" style="display:block"><use href="#markB"></use></svg></div>
+            <div style="font-size:12px; line-height:1.55; color:rgba(231,235,232,0.78)">Clear space on all sides equals the height of one inner bar. Minimum 18px on screen, 12mm in print, 40mm embroidered.</div>
+          </div>
+        </div>
+        <div style="flex:1 1 240px; display:flex; flex-direction:column; gap:16px; padding:26px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Do</div>
+          <div style="display:flex; flex-direction:column; gap:10px; font-size:12px; line-height:1.55; color:rgba(231,235,232,0.78)">
+            <div>Crest on Hunter Green, Carbon, Chalk or Gold.</div>
+            <div>Full colour crest wherever print allows.</div>
+            <div>Single-colour crest for embroidery, engraving and one-colour print.</div>
+            <div>Lockup horizontal by default, stacked when the space is square.</div>
+          </div>
+        </div>
+        <div style="flex:1 1 240px; display:flex; flex-direction:column; gap:16px; padding:26px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14)">
+          <div style="font-size:10px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#7C857F">Don't</div>
+          <div style="display:flex; flex-direction:column; gap:10px; font-size:12px; line-height:1.55; color:#7C857F">
+            <div>Add gradients, glows, bevels or drop shadows.</div>
+            <div>Rotate, stretch, outline or recolour the crest.</div>
+            <div>Place the crest on busy photography without a solid panel.</div>
+            <div>Set 1PB in any font other than Anybody Expanded.</div>
+            <div>Use gold as a background for large areas of text.</div>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap; padding:36px 40px; background:#14342B; border:1px solid rgba(200,164,77,0.3)">
+        <div style="display:flex; align-items:center; gap:20px">
+          <svg width="56" height="56" style="display:block"><use href="#markB"></use></svg>
+          <div style="width:1px; height:40px; background:rgba(200,164,77,0.35)"></div>
+          <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 130, 'wght' 800; font-size:38px; letter-spacing:0.01em; line-height:1; color:#C8A44D">1PB</div>
+        </div>
+        <div style="font-size:13px; font-weight:600; letter-spacing:0.32em; text-transform:uppercase; color:rgba(242,242,238,0.8)">Built to be better.</div>
+        <svg width="110" height="46" style="display:block"><use href="#stepBars"></use></svg>
+      </div>
+    </div>
+
+
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <div style="display:flex; align-items:baseline; gap:14px; border-bottom:1px solid rgba(200,164,77,0.2); padding-bottom:12px">
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 800; font-size:13px; color:#C8A44D">11</div>
+        <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 120, 'wght' 700; font-size:24px; letter-spacing:0.01em">Wallpapers</div>
+        <div style="font-size:12px; color:#7C857F; margin-left:auto">Phone 1170 × 2532 · desktop 2560 × 1440</div>
+      </div>
+      <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:flex-start">
+
+        <div style="display:flex; flex-direction:column; gap:10px">
+          <div style="width:200px; height:433px; background:#14342B; border:1px solid rgba(200,164,77,0.25); position:relative; overflow:hidden; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:26px; box-sizing:border-box">
+            <div style="position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); opacity:0.14"><svg width="330" height="330" style="display:block"><use href="#arcDevice"></use></svg></div>
+            <svg width="72" height="72" style="display:block; position:relative"><use href="#markB"></use></svg>
+            <div style="position:relative; display:flex; flex-direction:column; align-items:center; gap:12px">
+              <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 130, 'wght' 800; font-size:24px; line-height:1; letter-spacing:0.01em; color:#C8A44D">1PB</div>
+              <div style="height:1px; width:56px; background:rgba(200,164,77,0.5)"></div>
+              <div style="font-size:8px; font-weight:600; letter-spacing:0.3em; text-transform:uppercase; color:rgba(242,242,238,0.72); text-align:center">Built to be<br>better.</div>
+            </div>
+          </div>
+          <div style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#7C857F">Phone 01 · Crest centre</div>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:10px">
+          <div style="width:200px; height:433px; background:#0A0E0C; border:1px solid rgba(200,164,77,0.25); position:relative; overflow:hidden; display:flex; flex-direction:column; justify-content:flex-end; gap:20px; padding:26px 22px 44px; box-sizing:border-box">
+            <div style="position:absolute; right:-120px; top:-70px; opacity:0.3"><svg width="320" height="320" style="display:block"><use href="#arcDevice"></use></svg></div>
+            <div style="position:relative; font-family:Anybody, sans-serif; font-variation-settings:'wdth' 130, 'wght' 800; font-size:27px; line-height:0.96; color:#F2F2EE">BUILT<br>TO BE<br>BETTER.</div>
+            <div style="position:relative; display:flex; align-items:center; gap:10px">
+              <svg width="22" height="22" style="display:block"><use href="#markB"></use></svg>
+              <div style="font-size:8px; font-weight:600; letter-spacing:0.24em; text-transform:uppercase; color:#C8A44D">1PB · Croydon</div>
+            </div>
+          </div>
+          <div style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#7C857F">Phone 02 · Slogan, lock-screen safe</div>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:10px">
+          <div style="width:200px; height:433px; background:#14342B; border:1px solid rgba(200,164,77,0.25); position:relative; overflow:hidden; display:flex; flex-direction:column; justify-content:space-between; padding:0; box-sizing:border-box">
+            <div style="position:absolute; inset:0; display:flex; align-items:flex-end; gap:0; opacity:0.18">
+              <div style="flex:1; height:28%; background:#5AA286"></div>
+              <div style="flex:1; height:44%; background:#5AA286"></div>
+              <div style="flex:1; height:62%; background:#5AA286"></div>
+              <div style="flex:1; height:82%; background:#C8A44D"></div>
+            </div>
+            <div style="position:relative; padding:34px 22px 0; display:flex; justify-content:center"><svg width="40" height="40" style="display:block"><use href="#markB"></use></svg></div>
+            <div style="position:relative; padding:0 22px 46px; display:flex; flex-direction:column; align-items:center; gap:10px">
+              <div style="font-size:8px; font-weight:600; letter-spacing:0.28em; text-transform:uppercase; color:#C8A44D">1% Better</div>
+              <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 125, 'wght' 800; font-size:15px; line-height:1.05; text-align:center; color:#F2F2EE">BUILT TO<br>BE BETTER.</div>
+            </div>
+          </div>
+          <div style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#7C857F">Phone 03 · Step rhythm</div>
+        </div>
+
+        <div style="flex:1 1 320px; display:flex; flex-direction:column; gap:16px">
+          <div style="display:flex; flex-direction:column; gap:10px">
+            <div style="aspect-ratio:16/9; background:#14342B; border:1px solid rgba(200,164,77,0.25); position:relative; overflow:hidden; display:flex; align-items:center; justify-content:space-between; padding:38px 44px; box-sizing:border-box">
+              <div style="position:absolute; left:-90px; bottom:-150px; opacity:0.16"><svg width="380" height="380" style="display:block"><use href="#arcDevice"></use></svg></div>
+              <div style="position:relative; display:flex; flex-direction:column; gap:18px">
+                <div style="font-family:Anybody, sans-serif; font-variation-settings:'wdth' 130, 'wght' 800; font-size:40px; line-height:0.96; color:#F2F2EE">BUILT TO<br>BE BETTER.</div>
+                <div style="height:1px; width:120px; background:rgba(200,164,77,0.5)"></div>
+                <div style="font-size:10px; font-weight:600; letter-spacing:0.28em; text-transform:uppercase; color:#C8A44D">1PB · Croydon</div>
+              </div>
+              <svg width="96" height="96" style="display:block; position:relative"><use href="#markB"></use></svg>
+            </div>
+            <div style="font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#7C857F">Desktop · 2560 × 1440</div>
+          </div>
+          <div style="padding:22px; background:#0F1A16; border:1px solid rgba(200,164,77,0.14); font-size:13px; line-height:1.6; color:rgba(231,235,232,0.8)">Keep the centre third of a phone wallpaper clear — clock, notifications and app rows sit there. Crest either high or low, never behind the time. One gold element only; the rest is Hunter Green and Carbon.</div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</x-dc>
+</body>
+</html>
